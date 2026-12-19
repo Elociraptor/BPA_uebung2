@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="q-JjVSQg0Uqwpvfbk3je2A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="127.0.0.1/data/inventory.html" DesignTimeRectangle="1140, 439, 94, 49" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='search' tag='BUTTON' /&gt;" Guid="a3464e9f-876e-48d6-a67e-148f260f8706" ScopeSelectorArgument="&lt;html app='firefox.exe' title='Stockroom | Inventory lookup' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="ebd2db809447ef62515cf68f2b88fbaf.jpg" xmlns="">06xDw2oD-30-QjPCl162oBA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

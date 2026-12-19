@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Beschriftung",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "5U4GK35-ekaxa_xMPlBLaQ",
+  "Reference": "Zxf1iU40-EC5zDjJfaEQeQ/5U4GK35-ekaxa_xMPlBLaQ",
+  "ParentRef": "Zxf1iU40-EC5zDjJfaEQeQ/9nfWicZilE-8aDf-i7ZvLw",
+  "Created": "2026-12-19T11:54:57.9286117Z",
+  "Updated": "2026-12-19T11:54:57.9286117Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

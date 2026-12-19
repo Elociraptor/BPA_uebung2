@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Firefox Stockroom  Inventory lookup",
+  "Type": "Screen",
+  "Id": "9nfWicZilE-8aDf-i7ZvLw",
+  "Reference": "Zxf1iU40-EC5zDjJfaEQeQ/9nfWicZilE-8aDf-i7ZvLw",
+  "ParentRef": "Zxf1iU40-EC5zDjJfaEQeQ/XxYLq_gZkkCpi69ssQfH9w",
+  "Created": "2026-12-19T11:51:40.0755043Z",
+  "Updated": "2026-12-19T11:51:40.0755043Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,224 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>UiPath.CSV</x:String>
+      <x:String>UiPath.CSV.Activities</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>UiPath.DataTableUtilities</x:String>
+      <x:String>Windows.Win32.Foundation</x:String>
+      <x:String>Windows.Win32.Graphics.GdiPlus</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Services.RuntimeAnalyze.Contracts</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Models</x:String>
+      <x:String>System.Numerics</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.Workflow</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>UiPath.NPOI.Core</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="1922,2403" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="sd:DataTable" Name="orders" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="524,175" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Info" Message="[&quot;Order Availability Started&quot;]" />
+    <ui:ReadCsvFile FilePath="{x:Null}" DataTable="[orders]" Delimitator="Comma" DelimitatorForViewModel="Comma" DisplayName="Read CSV" sap:VirtualizedContainerService.HintSize="524,170" sap2010:WorkflowViewState.IdRef="ReadCsvFile_1" PathResource="[LocalResource.FromPath(&quot;data\\orders.csv&quot;)]" />
+    <ui:ForEachRow ColumnNames="{x:Null}" CurrentIndex="{x:Null}" DataTable="[orders]" DisplayName="For Each Row in Data Table" sap:VirtualizedContainerService.HintSize="524,2035" sap2010:WorkflowViewState.IdRef="ForEachRow_1">
+      <ui:ForEachRow.Body>
+        <ActivityAction x:TypeArguments="sd:DataRow">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="sd:DataRow" Name="CurrentRow" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Text" sap:VirtualizedContainerService.HintSize="522,1862" sap2010:WorkflowViewState.IdRef="Sequence_2">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="488,175" sap2010:WorkflowViewState.IdRef="LogMessage_2" Level="Info" Message="[&quot;Processing order&quot; &amp; CurrentRow(&quot;OrderID&quot;).ToString &amp; &quot;-&quot; &amp; CurrentRow(&quot;Product&quot;).ToString]" />
+            <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Firefox Stockroom  Inventory lookup" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="488,1627" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="Simulate" ScopeGuid="33924baa-75dc-43dd-bd79-f1fea9edb90a" Version="V2">
+              <uix:NApplicationCard.Body>
+                <ActivityAction x:TypeArguments="x:Object">
+                  <ActivityAction.Argument>
+                    <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                  </ActivityAction.Argument>
+                  <Sequence DisplayName="Ausführen" sap:VirtualizedContainerService.HintSize="486,1432" sap2010:WorkflowViewState.IdRef="Sequence_3">
+                    <Sequence.Variables>
+                      <Variable x:TypeArguments="x:String" Name="stock_amount" />
+                    </Sequence.Variables>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Product name'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,246" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InteractionMode="SameAsCard" ScopeIdentifier="33924baa-75dc-43dd-bd79-f1fea9edb90a" Text="[CurrentRow(&quot;Product&quot;).ToString]" Version="V5">
+                      <uix:NTypeInto.Target>
+                        <uix:TargetAnchorable BrowserURL="127.0.0.1/data/inventory.html" ContentHash="6KXFoibIx0KbaK3aM1Vd2Q" DesignTimeRectangle="661, 439, 469, 49" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='product' tag='INPUT' type='' class='' placeholder='Enter product' aaname='Product name' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="6ea51176-e51f-4977-8786-796451fc9d1d" InformativeScreenshot="a2fd359df3042f1d5dba16b2fe916586.jpg" IsResponsive="True" Reference="Zxf1iU40-EC5zDjJfaEQeQ/WSgjTAzzcEWqPlmFYXodqg" ScopeSelectorArgument="&lt;html app='firefox.exe' title='Stockroom | Inventory lookup' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                          <uix:TargetAnchorable.Anchors>
+                            <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                              <uix:Target DesignTimeRectangle="661, 411, 93, 19" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='LABEL' type='' class='' aaname='Product name' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Product name' /&gt;" Guid="72bf36d2-4c00-47d5-96f0-5a2805095e3f" SearchSteps="FuzzySelector" />
+                            </scg:List>
+                          </uix:TargetAnchorable.Anchors>
+                        </uix:TargetAnchorable>
+                      </uix:NTypeInto.Target>
+                      <uix:NTypeInto.VerifyOptions>
+                        <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+                          <uix:VerifyExecutionTypeIntoOptions.Retry>
+                            <InArgument x:TypeArguments="x:Boolean" />
+                          </uix:VerifyExecutionTypeIntoOptions.Retry>
+                          <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                            <InArgument x:TypeArguments="x:Double" />
+                          </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                        </uix:VerifyExecutionTypeIntoOptions>
+                      </uix:NTypeInto.VerifyOptions>
+                    </uix:NTypeInto>
+                    <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Search'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,194" sap2010:WorkflowViewState.IdRef="NClick_1" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="33924baa-75dc-43dd-bd79-f1fea9edb90a" Version="V5">
+                      <uix:NClick.Target>
+                        <uix:TargetAnchorable BrowserURL="127.0.0.1/data/inventory.html" ContentHash="q-JjVSQg0Uqwpvfbk3je2A" DesignTimeRectangle="1140, 439, 94, 49" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='search' tag='BUTTON' /&gt;" Guid="a3464e9f-876e-48d6-a67e-148f260f8706" InformativeScreenshot="ebd2db809447ef62515cf68f2b88fbaf.jpg" Reference="Zxf1iU40-EC5zDjJfaEQeQ/mr0sd0e130mH1Ezn0OS2IQ" ScopeSelectorArgument="&lt;html app='firefox.exe' title='Stockroom | Inventory lookup' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                      </uix:NClick.Target>
+                    </uix:NClick>
+                    <uix:NGetText DisplayName="Get Text 'Beschriftung'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,143" sap2010:WorkflowViewState.IdRef="NGetText_1" ScopeIdentifier="33924baa-75dc-43dd-bd79-f1fea9edb90a" TextString="[stock_amount]" Version="V5">
+                      <uix:NGetText.Target>
+                        <uix:TargetAnchorable BrowserURL="127.0.0.1/data/inventory.html" ContentHash="QDL0f_FzB0S4aWwGcbDEqg" DesignTimeRectangle="955, 597, 280, 32" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='stock' tag='DD' /&gt;" Guid="a4cd7738-38c8-40dc-9561-2c7bfe00785f" InformativeScreenshot="bce8e50eed3c5f471eb472ebf2d6f158.jpg" Reference="Zxf1iU40-EC5zDjJfaEQeQ/5U4GK35-ekaxa_xMPlBLaQ" ScopeSelectorArgument="&lt;html app='firefox.exe' title='Stockroom | Inventory lookup' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                      </uix:NGetText.Target>
+                    </uix:NGetText>
+                    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="452,175" sap2010:WorkflowViewState.IdRef="LogMessage_3" Level="Info" Message="[&quot;Product: &quot; &amp; CurrentRow(&quot;Product&quot;).ToString &amp; &quot; | Stock: &quot; &amp; stock_amount]" />
+                    <If Condition="[CInt(stock_amount) &gt;= CInt(CurrentRow(&quot;Quantity&quot;).ToString)]" sap:VirtualizedContainerService.HintSize="452,614" sap2010:WorkflowViewState.IdRef="If_1">
+                      <If.Then>
+                        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,226" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="416,166" sap2010:WorkflowViewState.IdRef="LogMessage_4" Level="Info" Message="[&quot;Amount available proceed to checkout&quot;]" />
+                        </Sequence>
+                      </If.Then>
+                      <If.Else>
+                        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="450,226" sap2010:WorkflowViewState.IdRef="Sequence_6">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="416,166" sap2010:WorkflowViewState.IdRef="LogMessage_5" Level="Info" Message="[&quot;Amount not available cancel Item&quot;]" />
+                        </Sequence>
+                      </If.Else>
+                    </If>
+                  </Sequence>
+                </ActivityAction>
+              </uix:NApplicationCard.Body>
+              <uix:NApplicationCard.TargetApp>
+                <uix:TargetApp Area="2552, -8, 1936, 1096" BrowserType="Firefox" ContentHash="xxZQo_YDQ0q6LDCRvbgtUw" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAlESURBVFhHrZR7VJRlHsffs2f/iBWVkvKyXkbNKNJEgQFmRhiYOzAMF7krEt7A5JJYbTfX22ZruWhraaVhXtKUIhWttFJcPZieAi1QlPtNEBFQyRvMZ88zg4hRbu3unPN53nmfd848n+f7+z2vJP0fP1wJyaDd3EpbsBNtwdJvoc/E/0A2V0Kg3QytwVm0Bku/hT4T/xUtgRlcDrIv3mbG9r0lMJSWQPHsvvSZ+N1c0MtoMsAlE7QFi92LxaHZ1EqTQTyT7kefid9NTUA2dVpoNMDlQPvuhcxFIzTqC6nXOVGvk36NPhM2tg1OJGfEIXJGSD0cUTpxRCmudzmjkHF+ClSqoVZjX7TZBM1GbKk06KBOW0idVvo1+kzw1sOJbHSma+uQ9q6tQyQB25UZXfuU1V37lFJvKPJM5EdvOKuEcl/7ghf0Yuf2a73OLlatyabeIqPB4kaDRerNPTcsHxbKykdgrTNk25BYqcrmPRU3tiiP3diilHpDwcQsTk6GQk9sIiKJmgD7oqIsdRr7fZWG62e0mZ21lmrqzW7Um6U79HzhhdFOLBrRyt+GwpsPwzsPwZoxhax0h7fksE5VyDqVlCuvcNrtXZWx16cm98Ts3a1FmVsoWf4Wrfvi6TrlC2W+UO4HFWqo8oeqAKjUQpmO9pKgL6kNqqTO5ESdSRLYBhuZj2bzogwWD4cVQ+AfzrD+IdjkDDuGwsePcmLW24tzvSpb83xq+UJRzwFlA18qG9ivqGO3VxWHEvfTccwMZxRwVgXnhEwAlGvhvJ6uUmO7tdoENcYsaoySwDYw90knUl1g4Vh4eRQs+TO8PhiyBt0jcWuHK19FHGaPXxOf+17koKqJr5SNNpF9ilpy5eXsNeXT/mUI/OADxVPgjD+UauGcHs4YsZYZoUrfSrXWiWrRhNVaiaQJGSS7Qtpj8NwYeGUkLL0j4QzruiW2D+XWdldOLVzLZ9rL7A1oYb/6El8IGUM57ceSaM1PoD5nDnyvgO9VUKSG0xr4UQ/FJig1Yq3Qir5IpEojSWJg+qRcZk6AlCdgwTh4YwRsGg4fjYQcmZ3NQ+EDZ/hoCHwygo5tSk4+u5VP9G02mc8CmvlUVUdl9sv2Pjg3BU6o4LgfnNDAd3ooMsE5kYIOynXZlIv3QLlOItqjlelu2CQyXGDrI7BzGOSOgn1j4aALHHaF/CfhkCt8/Th878HNIgNbgjvYHniVHfpWtqsb2RnwA1ePhECJAn5UQL4f5GvgqAEKTFBiwFpqgFJDIaXiTVhqkAjzghgPSHCDWRNg0RjYOsy2U/aOhi/G2Rc9Mh6+dbMdu7r989iZdpb3wm/xgeU6mwKvsEnTxAeKCvJT10GRp51/KeFzLRwwwDeBUKzBWqyHEiFjkqSGP2W6EayAcCHhbpcQScx/ApaPhR0yWwqXd6n49IUNvB5fxbLYa6yIv8mbcZ2sie5kbcQN1pmvsF7XxHpFGZs1B+2igmPukKODXCPsDYYSFVZRjsIggU1AjWEKPRLRHtjKkTQB5rrCRhktmz14WX+YzKAzLIys4bn4i7yY0MaihKssj+vgjakdZAW3sUbbwBqfUrImnLCXK388HHKDTQbYGgT7dXBaQddRA9ZjwQJJ2uWU8sgtbxM9EqIcQmLaJHj6KVg9hrz0FFKUh0g2niQ5ooSUuApSE+pYkNDIX+Ka+WtEM68FNrLSv4qV8h/4u+tR+Pwx2Dce9kyGfwZifT8Y8hVwwoeuvGCsB0IEkuQgM//hmks0+PuD3heClBDqDZGeEDcZMlw5+moEiV55zNB8Q0LIcWZEniIp7gxz486TFlXBc5YKXtGfZ6myhOVuJ9lsWA87HodtE2GLnK7XLFg/9oOv5XBIQecOC9dzQouv54RKkhiqnOcWoNKC2h90vhCoAosPRMjtaawdRbp+I7GqPcToDhJjPkJc+HFmhH/HbEsRqaYiFvp9x0ue3/Kqaz6Fz8yAd56CtR5Y31RjXe8LuR6Q50XXp2o6s0O5sSVs740tYZIkhrOOaSs6Hp8KSi34BYDWD4zdJRFpxHpQtUrOTPVHxCp2E6PeT4zuALHGb5ihO8wcv3xS5YfInHCQ96a8DcuegqUesEQBq70g2x22ecJOL26/a6Tz7XAurA5PubA6XJLEsPPB5PEXHkoGuRF8dOCrgQC1vSQijRAFRHlS9YqKNMMGYn1yiVV8RqxyN/GKPSR55pHslscG3zf4KdkHUj0h0wuWu8OqybYkeFeOdYOCm8vCuL0ykg+Tw4Z9mBwmSWJwkJn/WOaYVnB55DSsnibw1t9NQ9NLxKygI0VOfkgiq7SvsyxgNcv8V/O+ZimllgibJPGeMMcDMifBS+6wxBNWyGGVN7cWGbn5fBQXX4jaJXrPQWa2NaGNAwPnWWr7z6d9XDRdHkF301BpQN1LxKSyl0b0iDgx4uiKXpna3S+x7jDdHWZ7wHy5PYmXfOh83p+Op6O4OS+OXTGRE3fFREoC2yBwkJkfONU/dWPNgBTaxkXT6R6C1SMQvAx3RUQiojSiR8SxFTLi1JgVEOIDFm97zwixKG+Y7gOzFHTOUnPVEsVPkdOojI7PEonf2XhPAoIXH04cVeGYVlw9YC4tY2K5PSmMTnczVs9AkAuR7tJM6ZbxV4PGz35yRDpCyqiyiwlCVNwOCaDVO4arfjNoMSQWOMjMTr3XvEdA1CVp8DSXiv6pxdUDkqkbksBP4yO7RUJspbH1yJ1UFCIZrb1phZA4xuJ9IghQc21SMJdGT6fVZSaX3GYXp42PHpc2PlrqzT03gh4Jx/TimgHzqHCaScPweK66RnLLLZzbky22VHpkRK8IIdG4IiGFjo6JwTSPjKXReRbNg+bROGR+8dzRcS53Gu9+CfQkMXPwNJfT/VM31vVPRaRR4ZREpfN06ofH0jQ6iitPTOWKazhXXcO49mQol8ZO5cLwGGqcn6b2wTk0DHyGpgHpnHZKFTUf+kuL30/AJuEgMz+4yyk5uswxvaDOMQ2RSNXAuVQOnE3FwJm2dCoGzrLdC8ma/s8gftfQbwFnHZ/dtcQ5Sfnzmv+cPhO/wAMOMvPgxc5JyuP9U5eUOWYU1PfLoN4xnTrHdNtV3Nf2W9Be3m9BwXHH9CWLB80UCw/q3e2/Rp+J+yD+bICQcZCZR/0CI7qfid/8x4Xv8G9w9v8BGWNyKgAAAABJRU5ErkJggg==" InformativeScreenshot="76fdff0d5a7b527c9cd55a670781f894.jpg" Reference="Zxf1iU40-EC5zDjJfaEQeQ/9nfWicZilE-8aDf-i7ZvLw" Selector="&lt;html app='firefox.exe' title='Stockroom | Inventory lookup' /&gt;" Url="http://127.0.0.1:5500/data/inventory.html" Version="V3">
+                  <uix:TargetApp.SapInfo>
+                    <uix:SAPElementInfo IsSapSubsystem="False" WebAutomationFramework="Default" />
+                  </uix:TargetApp.SapInfo>
+                </uix:TargetApp>
+              </uix:NApplicationCard.TargetApp>
+            </uix:NApplicationCard>
+          </Sequence>
+        </ActivityAction>
+      </ui:ForEachRow.Body>
+    </ui:ForEachRow>
+  </Sequence>
+</Activity>

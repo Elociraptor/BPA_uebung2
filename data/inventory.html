@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stockroom | Inventory lookup</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5f8;color:#142942;font:16px system-ui,sans-serif}
+header{background:#132c45;color:white;padding:19px 6%;display:flex;align-items:center;gap:12px;font-size:20px}
+small{font-size:12px;letter-spacing:1.6px;font-weight:650}header small{margin-left:auto;color:#98e6cd}
+main{width:min(640px,92%);margin:8vh auto}h1{font-size:clamp(28px,5vw,39px);letter-spacing:-1.3px;margin:10px 0 25px}
+section{padding:clamp(18px,4vw,32px);background:white;border:1px solid #d6dfe7;border-radius:16px;box-shadow:0 10px 30px #132c4508}
+label{font-weight:650;font-size:14px}form{display:flex;gap:10px;margin:9px 0 14px}
+input,button{padding:13px;border:1px solid #99aabd;border-radius:8px;font:inherit}input{flex:1;min-width:0}button{background:#006957;color:white;cursor:pointer;font-weight:650;border:0;padding-inline:22px}button:hover{background:#004b40}
+p,main small,dt{color:#52657a;font-size:14px}dl{margin:28px 0 0;border-top:1px solid #d6dfe7;padding-top:22px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+dd{margin:6px 0;font-size:24px;font-weight:650;overflow-wrap:anywhere}#stock{color:#006957}#status{margin:15px 0 0;min-height:22px}
+</style>
+<header><svg width="30" height="32" viewBox="0 0 30 32" fill="none" stroke="#98e6cd" stroke-width="2"><path d="M2 9 15 2 28 9V23L15 30 2 23ZM2 9 15 16 28 9M15 16V30M9 5 22 12V18"/></svg><strong>Stockroom</strong><small>DEMO</small></header>
+<main><small>WAREHOUSE 01</small><h1>Inventory lookup</h1>
+<section><label for="product">Product name</label>
+<form id="lookup"><input id="product" autocomplete="off" placeholder="Enter product"><button id="search">Search</button></form>
+<p>Try Keyboard, Mouse or Monitor.</p>
+<div aria-live="polite"><dl><div><dt>Product</dt><dd id="result-product">—</dd></div><div><dt>Available units</dt><dd id="stock">—</dd></div></dl>
+<p id="status">Ready for search</p></div></section></main>
+<script>
+const inventory=new Map([['keyboard',10],['mouse',2],['monitor',0]]);
+const byId=id=>document.getElementById(id);
+function display(name,stock,status){
+ byId('result-product').textContent=name||'—';
+ byId('stock').textContent=stock??'—';
+ byId('status').textContent=status;
+}
+byId('product').oninput=()=>display('',null,'Ready for search');
+byId('lookup').onsubmit=event=>{
+ event.preventDefault();
+ const name=byId('product').value.trim().toLowerCase();
+ const stock=inventory.get(name);
+ display(name.charAt(0).toUpperCase()+name.slice(1),stock,!name?'Enter a product name':stock===undefined?'Product not found':'Product found');
+};
+</script>
+</html>

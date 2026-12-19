@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Firefox Stockroom  Inventory lookup",
+  "Type": "App",
+  "Id": "LzOF_xCXm0SqXOWMO3FETg",
+  "Reference": "Zxf1iU40-EC5zDjJfaEQeQ/LzOF_xCXm0SqXOWMO3FETg",
+  "Created": "2026-12-19T11:51:39.9928089Z",
+  "Updated": "2026-12-19T11:51:39.9928089Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
