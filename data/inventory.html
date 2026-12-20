@@ -18,11 +18,27 @@ dd{margin:6px 0;font-size:24px;font-weight:650;overflow-wrap:anywhere}#stock{col
 <main><small>WAREHOUSE 01</small><h1>Inventory lookup</h1>
 <section><label for="product">Product name</label>
 <form id="lookup"><input id="product" autocomplete="off" placeholder="Enter product"><button id="search">Search</button></form>
-<p>Try Keyboard, Mouse or Monitor.</p>
+<p>Try Lenovo ThinkPad T14 Gen 4, Logitech MX Master 3S, Lenovo ThinkVision P27h-30 or Brother QL-820NWB.</p>
 <div aria-live="polite"><dl><div><dt>Product</dt><dd id="result-product">—</dd></div><div><dt>Available units</dt><dd id="stock">—</dd></div></dl>
 <p id="status">Ready for search</p></div></section></main>
 <script>
-const inventory=new Map([['keyboard',10],['mouse',2],['monitor',0]]);
+const inventory=new Map([
+  ['lenovo thinkpad t14 gen 4', 10],
+  ['lenovo thinkvision p27h-30', 0],
+  ['logitech mx master 3s', 2],
+  ['keychron k2 pro', 15],
+  ['dell wd22tb4 dock', 8],
+  ['anker 565 usb-c hub', 24],
+  ['logitech brio 4k', 6],
+  ['jabra evolve2 65', 12],
+  ['shure mv7x', 4],
+  ['creative pebble pro', 9],
+  ['ugreen hdmi 2.1 cable', 35],
+  ['club3d displayport 1.4 cable', 18],
+  ['ubiquiti cat6a patch cable', 40],
+  ['rain design mstand', 7],
+  ['ergotron lx desk mount', 3]
+]);
 const byId=id=>document.getElementById(id);
 function display(name,stock,status){
  byId('result-product').textContent=name||'—';

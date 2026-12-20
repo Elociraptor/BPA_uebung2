@@ -1,0 +1,6 @@
+﻿OrderId,CheckedAt,Status,Reason
+1001,2026-12-20 17:41:32,Available,
+1002,2026-12-20 17:41:37,Unavaible,Only 2 out of 5 needed is available
+1003,2026-12-20 17:41:42,Unavaible,Only 0 out of 1 needed is available
+1004,2026-12-20 17:41:47,Available,
+1005,2026-12-20 17:41:52,Unavaible,Only 3 out of 4 needed is available
